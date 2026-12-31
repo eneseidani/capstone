@@ -2,7 +2,7 @@
 from pathlib import Path
 
 # Dates
-AS_OF_DATE = "2026-11-10"        # Model run date
+AS_OF_DATE = "2026-12-22"        # Model run date
 START_DATE = "2008-01-01"        # Analysis start date
 TEST_START = "2022-01-01"        # Test period start date
 VALIDATION_START = "2016-01-01"  # Validation period start date
@@ -31,7 +31,7 @@ REBALANCE_FREQUENCY = 60                                   # Portfolio rebalanci
 RANDOM_STATE = 42                                          # Fixed random state
 CLASSIFICATION_THRESHOLDS = (0.50, 0.55, 0.60, 0.65, 0.7)  # Thresholds used to convert the model's predicted probability into binary prediction
 MIN_AVERAGE_SELECTED_ASSETS = 20                           # Minimum average number of assets selected per validation rebalance
-HYPERPARAMETER_TUNING = False                              # Indicate whether to perform hyperparameter tuning
+HYPERPARAMETER_TUNING = True                               # Indicate whether to perform hyperparameter tuning
 
 # Portfolio optimization
 INITIAL_CAPITAL = 100000.0       # Initial portfolio value in USD
@@ -55,7 +55,7 @@ MACRO_WINDOWS = [20, 60, 252]
 CHANGE_WINDOWS = [20, 60]
 
 # FRED API key (need to be added)
-fred_api_key=""
+fred_api_key="71a6dd410a9a04c82bf76c0ee1981893"
 
 # Fama French files and URLs
 FAMA_FRENCH_FILES = {

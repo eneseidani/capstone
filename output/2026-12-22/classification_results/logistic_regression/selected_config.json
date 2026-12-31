@@ -1,0 +1,29 @@
+{
+    "algorithm": "Logistic Regression",
+    "specification": "With Regimes",
+    "model_params": {
+        "C": 0.001,
+        "solver": "liblinear",
+        "l1_ratio": 0.0,
+        "max_iter": 500,
+        "random_state": 42
+    },
+    "preprocessing": {
+        "numerical": "median imputation + StandardScaler",
+        "indicators": "passthrough",
+        "fitted_on": "training window only"
+    },
+    "screening": {
+        "rule": "Probability Threshold",
+        "threshold": 0.65,
+        "top_k": null,
+        "min_average_assets": 20,
+        "threshold_candidates": [
+            0.5,
+            0.55,
+            0.6,
+            0.65,
+            0.7
+        ]
+    }
+}

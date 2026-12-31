@@ -1,0 +1,2 @@
+Algorithm,Specification,Observations,Scored_Dates,Pooled_ROC_AUC,Pooled_Average_Precision,Mean_ROC_AUC,Mean_Average_Precision
+Logistic Regression,With Regimes,960,20,0.6404661238243589,0.6793102157249296,0.6133393917736385,0.7055837893245807
