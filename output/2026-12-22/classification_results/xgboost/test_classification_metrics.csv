@@ -1,0 +1,2 @@
+Algorithm,Specification,Observations,Scored_Dates,Pooled_ROC_AUC,Pooled_Average_Precision,Mean_ROC_AUC,Mean_Average_Precision
+XGBoost,Without Regimes,960,20,0.6428162707369243,0.7074449968198159,0.5816941591155511,0.6820847422835323

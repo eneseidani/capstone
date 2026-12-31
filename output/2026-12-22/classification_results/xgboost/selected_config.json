@@ -1,0 +1,32 @@
+{
+    "algorithm": "XGBoost",
+    "specification": "Without Regimes",
+    "model_params": {
+        "subsample": 1.0,
+        "reg_lambda": 20,
+        "n_estimators": 250,
+        "min_child_weight": 100,
+        "max_depth": 2,
+        "learning_rate": 0.05,
+        "colsample_bytree": 0.7,
+        "reg_alpha": 1.0,
+        "tree_method": "hist",
+        "objective": "binary:logistic",
+        "eval_metric": "logloss",
+        "n_jobs": -1,
+        "random_state": 42
+    },
+    "screening": {
+        "rule": "Probability Threshold",
+        "threshold": 0.65,
+        "top_k": null,
+        "min_average_assets": 20,
+        "threshold_candidates": [
+            0.5,
+            0.55,
+            0.6,
+            0.65,
+            0.7
+        ]
+    }
+}
